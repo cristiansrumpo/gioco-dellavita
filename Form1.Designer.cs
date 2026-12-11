@@ -28,13 +28,80 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            this.btn_dado = new System.Windows.Forms.Button();
+            this.pct_dado2 = new System.Windows.Forms.PictureBox();
+            this.pct_dado1 = new System.Windows.Forms.PictureBox();
+            this.pct_tabellone = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.pct_dado2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pct_dado1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pct_tabellone)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // btn_dado
+            // 
+            this.btn_dado.Location = new System.Drawing.Point(837, 606);
+            this.btn_dado.Name = "btn_dado";
+            this.btn_dado.Size = new System.Drawing.Size(140, 50);
+            this.btn_dado.TabIndex = 1;
+            this.btn_dado.Text = "PREMI PER GIRARE IL DADO";
+            this.btn_dado.UseVisualStyleBackColor = true;
+            this.btn_dado.Click += new System.EventHandler(this.btn_dado_Click);
+            // 
+            // pct_dado2
+            // 
+            this.pct_dado2.Image = global::gioco_dellavita.Properties.Resources.dice61;
+            this.pct_dado2.Location = new System.Drawing.Point(837, 523);
+            this.pct_dado2.Name = "pct_dado2";
+            this.pct_dado2.Size = new System.Drawing.Size(95, 77);
+            this.pct_dado2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pct_dado2.TabIndex = 3;
+            this.pct_dado2.TabStop = false;
+            // 
+            // pct_dado1
+            // 
+            this.pct_dado1.Image = global::gioco_dellavita.Properties.Resources.dice5;
+            this.pct_dado1.Location = new System.Drawing.Point(837, 423);
+            this.pct_dado1.Name = "pct_dado1";
+            this.pct_dado1.Size = new System.Drawing.Size(95, 94);
+            this.pct_dado1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pct_dado1.TabIndex = 2;
+            this.pct_dado1.TabStop = false;
+            // 
+            // pct_tabellone
+            // 
+            this.pct_tabellone.Image = ((System.Drawing.Image)(resources.GetObject("pct_tabellone.Image")));
+            this.pct_tabellone.Location = new System.Drawing.Point(-5, 1);
+            this.pct_tabellone.Name = "pct_tabellone";
+            this.pct_tabellone.Size = new System.Drawing.Size(836, 655);
+            this.pct_tabellone.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pct_tabellone.TabIndex = 0;
+            this.pct_tabellone.TabStop = false;
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(990, 668);
+            this.Controls.Add(this.pct_dado2);
+            this.Controls.Add(this.pct_dado1);
+            this.Controls.Add(this.btn_dado);
+            this.Controls.Add(this.pct_tabellone);
+            this.Name = "Form1";
             this.Text = "Form1";
+            ((System.ComponentModel.ISupportInitialize)(this.pct_dado2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pct_dado1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pct_tabellone)).EndInit();
+            this.ResumeLayout(false);
+
         }
 
         #endregion
+
+        private System.Windows.Forms.PictureBox pct_tabellone;
+        private System.Windows.Forms.Button btn_dado;
+        private System.Windows.Forms.PictureBox pct_dado1;
+        private System.Windows.Forms.PictureBox pct_dado2;
     }
 }
 

@@ -9,12 +9,51 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace gioco_dellavita
-{
+{ 
     public partial class Form1 : Form
     {
+        Random rnd = new Random();
+        int dado1 = 0;
+        int dado2 = 0;
+        int somma = 0;
         public Form1()
         {
             InitializeComponent();
+        }
+
+        private void btn_dado_Click(object sender, EventArgs e)
+        {
+            dado1 = rnd.Next(1,7);
+            dado2 = rnd.Next(1, 7);
+            somma = dado1 + dado2;
+            
+            switch (somma)
+            {
+                case 1:
+                    pct_dado1.Image = Properties.Resources.dice1;
+                    pct_dado2.Image = Properties.Resources.dice1;
+                    break;
+                case 2:
+                    pct_dado1.Image = Properties.Resources.dice2;
+                    pct_dado2.Image = Properties.Resources.dice2;
+                    break;
+                case 3:
+                    pct_dado1.Image = Properties.Resources.dice3;
+                    pct_dado2.Image = Properties.Resources.dice3;
+                    break;
+                case 4:
+                    pct_dado1.Image = Properties.Resources.dice4;
+                    pct_dado2.Image = Properties.Resources.dice4;
+                    break;
+                case 5:
+                    pct_dado1.Image = Properties.Resources.dice5;
+                    pct_dado2.Image = Properties.Resources.dice1;
+                    break;
+                case 6:
+                    pct_dado1.Image = Properties.Resources.dice6;
+                    pct_dado2.Image = Properties.Resources.dice6;
+                    break;
+            }
         }
     }
 }
