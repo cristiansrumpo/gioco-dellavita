@@ -10,9 +10,24 @@ using System.Windows.Forms;
 
 namespace gioco_dellavita
 { 
+    struct punto
+    {
+        public int x; public int y;
+    }
+    struct eventi
+    {
+
+    }
+    struct casella
+    {
+
+    }
+
     public partial class Form1 : Form
     {
+        punto p1 = new punto();
         Random rnd = new Random();
+
         int dado1 = 0;
         int dado2 = 0;
         int somma = 0;
@@ -47,11 +62,9 @@ namespace gioco_dellavita
                     break;
                 case 5:
                     pct_dado1.Image = Properties.Resources.dice5;
-                    pct_dado2.Image = Properties.Resources.dice1;
                     break;
                 case 6:
                     pct_dado1.Image = Properties.Resources.dice6;
-                    pct_dado2.Image = Properties.Resources.dice6;
                     break;
             }
         }

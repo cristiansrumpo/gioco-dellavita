@@ -50,10 +50,10 @@
             // 
             // pct_dado2
             // 
-            this.pct_dado2.Image = global::gioco_dellavita.Properties.Resources.dice61;
-            this.pct_dado2.Location = new System.Drawing.Point(837, 523);
+            this.pct_dado2.Image = global::gioco_dellavita.Properties.Resources.dice6;
+            this.pct_dado2.Location = new System.Drawing.Point(837, 524);
             this.pct_dado2.Name = "pct_dado2";
-            this.pct_dado2.Size = new System.Drawing.Size(95, 77);
+            this.pct_dado2.Size = new System.Drawing.Size(95, 76);
             this.pct_dado2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pct_dado2.TabIndex = 3;
             this.pct_dado2.TabStop = false;

@@ -153,29 +153,9 @@ namespace gioco_dellavita.Properties {
         /// <summary>
         ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap dice51 {
-            get {
-                object obj = ResourceManager.GetObject("dice51", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap dice6 {
             get {
                 object obj = ResourceManager.GetObject("dice6", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap dice61 {
-            get {
-                object obj = ResourceManager.GetObject("dice61", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -116,5 +116,17 @@
   <ItemGroup>
     <None Include="Resources\dice61.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dice12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dice22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dice32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dice42.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
