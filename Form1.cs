@@ -45,6 +45,7 @@ namespace gioco_dellavita
             somma = dado1 + dado2;
             switch (dado1)
             {
+<<<<<<< Updated upstream
                 case 1: pct_dado1.Image = Properties.Resources.dice1; 
                 break;
 
@@ -67,6 +68,30 @@ namespace gioco_dellavita
 
                 case 6: pct_dado1.Image = Properties.Resources.dice6; 
                 break;
+=======
+                case 1:
+                    pct_dado1.Image = Properties.Resources.dice1;
+                    pct_dado2.Image = Properties.Resources.dice1;
+                    break;
+                case 2:
+                    pct_dado1.Image = Properties.Resources.dice2;
+                    pct_dado2.Image = Properties.Resources.dice2;
+                    break;
+                case 3:
+                    pct_dado1.Image = Properties.Resources.dice3;
+                    pct_dado2.Image = Properties.Resources.dice3;
+                    break;
+                case 4:
+                    pct_dado1.Image = Properties.Resources.dice4;
+                    pct_dado2.Image = Properties.Resources.dice4;
+                    break;
+                case 5:
+                    pct_dado1.Image = Properties.Resources.dice5;
+                    break;
+                case 6:
+                    pct_dado1.Image = Properties.Resources.dice6;
+                    break;
+>>>>>>> Stashed changes
             }
 
             switch (dado2)
