@@ -33,6 +33,7 @@
             this.pct_dado2 = new System.Windows.Forms.PictureBox();
             this.pct_dado1 = new System.Windows.Forms.PictureBox();
             this.pct_tabellone = new System.Windows.Forms.PictureBox();
+            this.lbl_sommadadi = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pct_dado2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pct_dado1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pct_tabellone)).BeginInit();
@@ -51,7 +52,7 @@
             // pct_dado2
             // 
             this.pct_dado2.Image = global::gioco_dellavita.Properties.Resources.dice6;
-            this.pct_dado2.Location = new System.Drawing.Point(837, 524);
+            this.pct_dado2.Location = new System.Drawing.Point(850, 524);
             this.pct_dado2.Name = "pct_dado2";
             this.pct_dado2.Size = new System.Drawing.Size(95, 76);
             this.pct_dado2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -61,7 +62,7 @@
             // pct_dado1
             // 
             this.pct_dado1.Image = global::gioco_dellavita.Properties.Resources.dice5;
-            this.pct_dado1.Location = new System.Drawing.Point(837, 423);
+            this.pct_dado1.Location = new System.Drawing.Point(850, 424);
             this.pct_dado1.Name = "pct_dado1";
             this.pct_dado1.Size = new System.Drawing.Size(95, 94);
             this.pct_dado1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -78,11 +79,22 @@
             this.pct_tabellone.TabIndex = 0;
             this.pct_tabellone.TabStop = false;
             // 
+            // lbl_sommadadi
+            // 
+            this.lbl_sommadadi.AutoSize = true;
+            this.lbl_sommadadi.Font = new System.Drawing.Font("Comic Sans MS", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_sommadadi.Location = new System.Drawing.Point(834, 399);
+            this.lbl_sommadadi.Name = "lbl_sommadadi";
+            this.lbl_sommadadi.Size = new System.Drawing.Size(118, 16);
+            this.lbl_sommadadi.TabIndex = 4;
+            this.lbl_sommadadi.Text = "la somma dei dadi è:";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(990, 668);
+            this.Controls.Add(this.lbl_sommadadi);
             this.Controls.Add(this.pct_dado2);
             this.Controls.Add(this.pct_dado1);
             this.Controls.Add(this.btn_dado);
@@ -93,6 +105,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pct_dado1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pct_tabellone)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -102,6 +115,7 @@
         private System.Windows.Forms.Button btn_dado;
         private System.Windows.Forms.PictureBox pct_dado1;
         private System.Windows.Forms.PictureBox pct_dado2;
+        private System.Windows.Forms.Label lbl_sommadadi;
     }
 }
 
